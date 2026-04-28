@@ -70,7 +70,7 @@ docker-compose down
 - Spark History Server: http://localhost:18080
 
 ## Included Technologies
-- Spark 3.5.0
+- Spark 3.5.1
 - Python 3
 - PySpark
 - Pandas

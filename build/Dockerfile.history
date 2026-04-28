@@ -1,11 +1,11 @@
-FROM openjdk:11-jdk
+FROM adoptopenjdk/openjdk11
 
 ARG spark_version="3.5.0"
 ARG spark_home="/opt/spark"
 ARG spark_conf="/etc/spark/conf"
 ARG created_date="`date -u +\"%Y-%m-%dT%H:%M:%SZ\"`"
 
-LABEL author="Luan Moreno"
+LABEL author="Marcelo Pedroni"
 LABEL image="spark-history-server"
 LABEL build_date="${created_date}"
 LABEL version="${spark_version}"

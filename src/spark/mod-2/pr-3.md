@@ -37,7 +37,7 @@ spark-submit \
 ```
 
 ## Essential Parameters
-
+  
 ### Deployment Configuration
 
 These parameters control where and how your application runs:
